@@ -1,0 +1,1 @@
+Pretty self explanatory. It's the limit the drops won't pass. Pretty useful on slow machines or if you just want a few drops.
